@@ -18,6 +18,8 @@ A simple diary MVP with a sepia-themed frontend, a Django backend, PostgreSQL st
 2. Start Docker services
    - docker compose up -d
 
+   This creates persistent storage for Postgres and Chroma so your data survives a machine restart.
+
 3. Install backend dependencies
    - cd backend
    - pip install -r requirements.txt
